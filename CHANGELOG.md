@@ -6,6 +6,19 @@ This file records the notable changes in each dsh-im release. Its format follows
 
 ## [Unreleased]
 
+## [5.13.0] - 2026-12-09
+
+本仓库作为定制分支的首个发布：包名改为 `@laraveladmin/dsh-im`，渠道能力与上游 5.12.0 一致。
+
+First release of this repository as a customized fork: the package is published as `@laraveladmin/dsh-im`; channel behaviour matches upstream 5.12.0.
+
+### Changed / 变更
+
+- npm 包名、插件行 id 与客户端 loader id 改为 `@laraveladmin/dsh-im` 与 `laraveladmin-dsh-im`；更新检查与 GitHub 安装器指向本仓库。
+  The npm package name, plugin row id and client loader id are now `@laraveladmin/dsh-im` and `laraveladmin-dsh-im`; update checks and the GitHub installer point at this repository.
+- README 移除上游的赞助与榜单内容，补充 fork 说明。
+  The README drops upstream sponsorship and ranking content, and documents the fork instead.
+
 ## [5.12.0] - 2026-12-05
 
 ### Fixed / 修复
@@ -2309,7 +2322,8 @@ Thanks to [@Dong09](https://github.com/Dong09) for the Matrix conversation-conte
 - 改进 npm 发布包结构，保留 CLI 入口并避免安装脚本拦截。
   Improved npm package contents to preserve the CLI entry point and avoid install-script blocking.
 
-[Unreleased]: https://github.com/xmanrui/dsh-im/compare/v5.10.0...HEAD
+[Unreleased]: https://github.com/laraveladmin-cn/dsh-im/compare/v5.13.0...HEAD
+[5.13.0]: https://github.com/laraveladmin-cn/dsh-im/releases/tag/v5.13.0
 [5.10.0]: https://github.com/xmanrui/dsh-im/compare/v5.9.1...v5.10.0
 [5.9.1]: https://github.com/xmanrui/dsh-im/compare/v5.9.0...v5.9.1
 [5.9.0]: https://github.com/xmanrui/dsh-im/compare/v5.8.0...v5.9.0

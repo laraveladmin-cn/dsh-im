@@ -10,12 +10,8 @@
   <p><strong>Connecting DeepSeek Harness</strong></p>
 
   <p>
-    <img src="https://dsh-im-random-badge.xmanrui-dsh-im.workers.dev" alt="滑动变祖器：今天是梁子或今天是梁圣（随机）">
-    <a href="LICENSE"><img src="https://img.shields.io/github/license/xmanrui/dsh-im" alt="MIT 许可证"></a>
-    <a href="#recognition"><img src="https://img.shields.io/badge/DeepSeek%20Harness-%E5%AE%98%E6%96%B9%E8%B5%9E%E5%8A%A9-4176E6?style=flat" alt="DeepSeek Harness 官方赞助"></a>
-    <a href="https://deepseek1024.com/"><img src="https://img.shields.io/badge/deepseek1024-%E4%B8%8B%E8%BD%BD%E9%87%8FTop%2010-D97706?style=flat" alt="deepseek1024 下载量Top 10"></a>
-    <a href="https://dshfind.com/zh/plugins/xmanrui/dsh-im"><img src="https://img.shields.io/badge/dshfind-%E5%88%86%E7%B1%BB%E7%AC%AC%E4%B8%80-d97706" alt="dshfind: 分类第一"></a>
-    <a href="https://dshfind.com/zh/plugins/xmanrui/dsh-im?ref=badge"><img src="https://dshfind.com/api/badge/xmanrui/dsh-im?metric=downloads&amp;lang=zh" alt="dshfind downloads"></a>
+    <a href="https://www.npmjs.com/package/@laraveladmin/dsh-im"><img src="https://img.shields.io/npm/v/@laraveladmin/dsh-im" alt="npm version"></a>
+    <a href="LICENSE"><img src="https://img.shields.io/github/license/laraveladmin-cn/dsh-im" alt="MIT 许可证"></a>
   </p>
 
   <p>
@@ -31,42 +27,14 @@
     <img src="https://img.shields.io/badge/iMessage-34C759?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTEyIDNDNS45MjUgMyAxIDcuMDI5IDEgMTJjMCAyLjc1MSAxLjUxNCA1LjIxNCAzLjkwMSA2Ljg2NS4yOTEgMS41MjYtLjE3NCAyLjY0OC0xLjI1OCAzLjY0IDIuMDQ3LjAyNSAzLjQ0Mi0uNTA5IDQuNjQzLTEuNThBMTMuMiAxMy4yIDAgMCAwIDEyIDIxYzYuMDc1IDAgMTEtNC4wMjkgMTEtOVMxOC4wNzUgMyAxMiAzWiIvPjwvc3ZnPg%3D%3D" alt="iMessage">
   </p>
 
-  <p>
-    <a href="https://trendshift.io/repositories/169119#achievements">
-      <img src="https://trendshift.io/api/badge/repositories/169119" alt="DSH-IM — GitHub Trending JavaScript 日榜第 7 名" width="48%" align="middle">
-    </a>&nbsp;
-    <a href="https://trendshift.io/repositories/169119#achievements">
-      <img src="https://trendshift.io/api/badge/trendshift/repositories/169119/daily?language=JavaScript" alt="DSH-IM — Trendshift JavaScript 日榜第 3 名" width="48%" align="middle">
-    </a>
-  </p>
-
   <p><strong>简体中文</strong> · <a href="README.en.md">English</a></p>
 </div>
 
 ---
 
-## ❤️ 赞助商
+## 关于本分支
 
-<table width="100%">
-  <tr>
-    <td width="180" align="center" valign="middle">
-      <a href="https://88api.net/sign-up?aff=lJoL"><img src="assets/sponsors/88api.jpg" alt="88API Token聚合平台" width="150"></a>
-    </td>
-    <td valign="middle">
-      <a href="https://88api.net/sign-up?aff=lJoL"><strong>88API Token聚合平台</strong></a>赞助了本项目！88API 是一家由香港企业运营并且主要面向开发者、创作者与 AI 应用用户的一站式多模型 API 平台，通过统一接口接入文本、图片、语音和视频模型，覆盖 AI 编程、智能翻译、内容创作、配音、图像生成、视频生成等常见工作流。可提供高质量的折扣Deepseek官转算力和自有B300集群自部署Deepseek算力；支持国际主流付款方式，可提供发票，提供企业级稳定服务。<a href="https://88api.net/sign-up?aff=lJoL"><strong>通过此链接注册可以获取专属赠送额度！</strong></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="180" align="center" valign="middle">
-      <a id="recognition"></a>
-      <a href="https://github.com/deepseek-ai/deepseek-harness"><strong>DeepSeek<br>Harness</strong></a>
-    </td>
-    <td valign="middle">
-      <strong>DSH-IM 已获得 <a href="https://github.com/deepseek-ai/deepseek-harness">DeepSeek Harness</a> 官方 Token 赞助</strong>。感谢官方对本项目的支持！
-      <p>本项目由社区开发者独立开发与维护。</p>
-    </td>
-  </tr>
-</table>
+本仓库是 [xmanrui/dsh-im](https://github.com/xmanrui/dsh-im) 的定制分支：保留上游全部 IM 渠道能力与 MIT 许可证，本分支的改动与发布由 [laraveladmin-cn](https://github.com/laraveladmin-cn) 维护，npm 包名为 **`@laraveladmin/dsh-im`**。上游项目的赞助、榜单与荣誉仅属于上游项目，不在本分支之列。
 
 ---
 

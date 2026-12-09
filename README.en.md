@@ -9,12 +9,8 @@
   <p><strong>Connecting DeepSeek Harness</strong></p>
 
   <p>
-    <img src="https://dsh-im-random-badge.xmanrui-dsh-im.workers.dev" alt="滑动变祖器：今天是梁子或今天是梁圣（随机）">
-    <a href="LICENSE"><img src="https://img.shields.io/github/license/xmanrui/dsh-im" alt="MIT license"></a>
-    <a href="#recognition"><img src="https://img.shields.io/badge/DeepSeek%20Harness-Official%20Sponsorship-4176E6?style=flat" alt="DeepSeek Harness Official Sponsorship"></a>
-    <a href="https://deepseek1024.com/"><img src="https://img.shields.io/badge/deepseek1024-Top%2010%20Downloads-D97706?style=flat" alt="deepseek1024 Top 10 Downloads"></a>
-    <a href="https://dshfind.com/zh/plugins/xmanrui/dsh-im"><img src="https://img.shields.io/badge/dshfind-%E5%88%86%E7%B1%BB%E7%AC%AC%E4%B8%80-d97706" alt="dshfind: 分类第一"></a>
-    <a href="https://dshfind.com/zh/plugins/xmanrui/dsh-im?ref=badge"><img src="https://dshfind.com/api/badge/xmanrui/dsh-im?metric=downloads&amp;lang=zh" alt="dshfind downloads"></a>
+    <a href="https://www.npmjs.com/package/@laraveladmin/dsh-im"><img src="https://img.shields.io/npm/v/@laraveladmin/dsh-im" alt="npm version"></a>
+    <a href="LICENSE"><img src="https://img.shields.io/github/license/laraveladmin-cn/dsh-im" alt="MIT license"></a>
   </p>
 
   <p>
@@ -30,42 +26,14 @@
     <img src="https://img.shields.io/badge/iMessage-34C759?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTEyIDNDNS45MjUgMyAxIDcuMDI5IDEgMTJjMCAyLjc1MSAxLjUxNCA1LjIxNCAzLjkwMSA2Ljg2NS4yOTEgMS41MjYtLjE3NCAyLjY0OC0xLjI1OCAzLjY0IDIuMDQ3LjAyNSAzLjQ0Mi0uNTA5IDQuNjQzLTEuNThBMTMuMiAxMy4yIDAgMCAwIDEyIDIxYzYuMDc1IDAgMTEtNC4wMjkgMTEtOVMxOC4wNzUgMyAxMiAzWiIvPjwvc3ZnPg%3D%3D" alt="iMessage">
   </p>
 
-  <p>
-    <a href="https://trendshift.io/repositories/169119#achievements">
-      <img src="https://trendshift.io/api/badge/repositories/169119" alt="DSH-IM — GitHub Trending #7 JavaScript Repository Of The Day" width="48%" align="middle">
-    </a>&nbsp;
-    <a href="https://trendshift.io/repositories/169119#achievements">
-      <img src="https://trendshift.io/api/badge/trendshift/repositories/169119/daily?language=JavaScript" alt="DSH-IM — Trendshift #3 JavaScript Repository Of The Day" width="48%" align="middle">
-    </a>
-  </p>
-
   <p><a href="README.md">简体中文</a> · <strong>English</strong></p>
 </div>
 
 ---
 
-## ❤️ Sponsors
+## About this fork
 
-<table width="100%">
-  <tr>
-    <td width="180" align="center" valign="middle">
-      <a href="https://88api.net/sign-up?aff=lJoL"><img src="assets/sponsors/88api.jpg" alt="88API Token Aggregation Platform" width="150"></a>
-    </td>
-    <td valign="middle">
-      <a href="https://88api.net/sign-up?aff=lJoL"><strong>88API Token Aggregation Platform</strong></a> sponsors this project! Operated by a Hong Kong company, 88API is an all-in-one, multi-model API platform for developers, creators, and AI application users. Its unified interface connects text, image, speech, and video models for workflows including AI coding, translation, content creation, voiceovers, image generation, and video generation. It offers high-quality, discounted access to official DeepSeek inference services and self-hosted DeepSeek inference on its own B300 clusters. It supports major international payment methods, provides invoices, and offers enterprise-grade reliable service. <a href="https://88api.net/sign-up?aff=lJoL"><strong>Sign up through this link to receive exclusive bonus credits!</strong></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="180" align="center" valign="middle">
-      <a id="recognition"></a>
-      <a href="https://github.com/deepseek-ai/deepseek-harness"><strong>DeepSeek<br>Harness</strong></a>
-    </td>
-    <td valign="middle">
-      <strong>DSH-IM has received official sponsorship from <a href="https://github.com/deepseek-ai/deepseek-harness">DeepSeek Harness</a> in the form of token credits</strong>. Thank you to the DeepSeek Harness team for supporting this project!
-      <p>This project is independently developed and maintained by community developers.</p>
-    </td>
-  </tr>
-</table>
+This repository is a customized fork of [xmanrui/dsh-im](https://github.com/xmanrui/dsh-im). It keeps every upstream IM channel and the MIT license; changes and releases in this branch are maintained by [laraveladmin-cn](https://github.com/laraveladmin-cn), and the npm package is **`@laraveladmin/dsh-im`**. Upstream sponsorships, rankings and honors belong to the upstream project only.
 
 ---
 
