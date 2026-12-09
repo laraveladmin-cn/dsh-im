@@ -57,3 +57,11 @@ dsh plugin --profile desktop add -w link:$PWD
 ```
 
 改动 `lib/` 后重启 DSH Desktop 才会加载新的 Host 代码。
+
+## 4.1 市场条目（本仓库具体状态）
+
+- 条目文件：`market/awesome-dsh-plugin-entry.yml`（对应目标仓库的 `data/plugins/laraveladmin-cn__dsh-im.yml`）。
+- PR 分支已推送到 fork：`laraveladmin-cn/awesome-dsh-plugin` 的 **`add/laraveladmin-cn-dsh-im`**（提交 `ee9ae99`，基于上游 `main`）。
+- PR 正文草稿：`market/awesome-dsh-plugin-pr.md`。
+- **提交时间门槛**：fork 仓库 `laraveladmin-cn/dsh-im` 创建于 `2026-12-09T04:03:56Z`，CI 要求仓库满 1 天 → **2026-12-10T04:03:56Z 之后**（北京时间 2026-12-10 12:03）再开 PR。
+- 上游 `xmanrui/dsh-im` 已在目录中；PR 正文已说明本包是独立 npm 包并列出差异，维护者若判定重复则关闭并不再重复提交。
