@@ -170,7 +170,7 @@ dsh plugin --profile web add -w @laraveladmin/dsh-im
 如需试用尚未发布到 npm 的最新代码，可以改用 GitHub 源安装器：
 
 ```sh
-npx -y github:xmanrui/dsh-im install
+npx -y github:laraveladmin-cn/dsh-im install
 ```
 
 GitHub 源安装会直接拉取并构建 Git 依赖；pnpm 10 及以上版本可能要求先在 profile 的 `pnpm-workspace.yaml` 中允许该依赖执行构建脚本。普通用户建议优先使用 npm 稳定版。
@@ -193,15 +193,15 @@ GitHub 源安装会直接拉取并构建 Git 依赖；pnpm 10 及以上版本可
 >
 >    ```sh
 >    # macOS / Linux
->    PATH="/opt/homebrew/bin:$PATH" dsh plugin --profile web add --save-exact github:xmanrui/dsh-im
+>    PATH="/opt/homebrew/bin:$PATH" dsh plugin --profile web add --save-exact github:laraveladmin-cn/dsh-im
 >    ```
 >
 >    ```powershell
 >    # Windows PowerShell
->    $env:PATH = "<pnpm 10.x 所在目录>;$env:PATH"; dsh plugin --profile web add --save-exact github:xmanrui/dsh-im
+>    $env:PATH = "<pnpm 10.x 所在目录>;$env:PATH"; dsh plugin --profile web add --save-exact github:laraveladmin-cn/dsh-im
 >    ```
 >
-> `npx -y github:xmanrui/dsh-im install` 会在调用 pnpm 前检测这类不匹配（兼容 pnpm 12 写入的 JSON 格式 `.modules.yaml`），并给出与上面相同的提示。
+> `npx -y github:laraveladmin-cn/dsh-im install` 会在调用 pnpm 前检测这类不匹配（兼容 pnpm 12 写入的 JSON 格式 `.modules.yaml`），并给出与上面相同的提示。
 
 安装后，在对应渠道页面按照内置引导完成扫码或凭据配置。所有 Secret 和 Token 只提交给本机 Harness Host，并写入受保护的凭据存储；状态接口和机器人列表不会回传这些凭据。
 

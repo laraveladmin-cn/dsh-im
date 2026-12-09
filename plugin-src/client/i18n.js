@@ -1442,6 +1442,24 @@ const EN = Object.freeze({
   '{n} 分钟前': '{n} minutes ago',
   '{n} 小时前': '{n} hours ago',
   '{n} 天前': '{n} days ago',
+
+  // Support dialog (header heart button)
+  '支持': 'Support',
+  '支持 DSH-IM': 'Support DSH-IM',
+  '关闭支持': 'Close support',
+  '这是 DSH-IM 插件，用于把 IM 机器人接入 DeepSeek Harness。': 'This is the DSH-IM plugin, which connects IM bots to DeepSeek Harness.',
+  '项目': 'Project',
+  '版本': 'Version',
+  '仓库': 'Repository',
+  'npm 包': 'npm package',
+  '捐赠': 'Donation',
+  '支付宝': 'Alipay',
+  '微信支付': 'WeChat Pay',
+  '点击放大': 'Click to enlarge',
+  '捐赠二维码': 'Donation QR code',
+  '捐赠二维码加载失败，点击在新窗口打开': 'The donation QR code failed to load; open it in a new window.',
+  '打开原图': 'Open original',
+  '如果 DSH-IM 对你有帮助，可以请作者喝杯咖啡。捐赠完全自愿，不影响功能、许可与更新。': 'If DSH-IM helps you, you can buy the author a coffee. Donations are voluntary and change nothing about features, licensing or updates.',
 });
 
 export const en = EN;

@@ -83,6 +83,7 @@ import { DELIVERY_SYNC_SETTINGS_RPC_CHANNEL } from './delivery-sync-settings.js'
 import { installSessionChannelLogos } from './session-channel-logos.js';
 import { installDsBotSessionAvatars } from './ds-bot-session-avatars.js';
 import { UpdatePanel, UPDATE_RPC_CHANNEL } from './update-panel.js';
+import { SupportEntry } from './support-dialog.js';
 import { WorkspaceDirectoryPickerContext } from './workspace-editor.js';
 import { IMPanelErrorBoundary } from './panel-error-boundary.js';
 import { installImPluginPage } from './plugin-page.js';
@@ -348,6 +349,7 @@ export function IMSettingsTab({
           clientVersion: IM_PLUGIN_VERSION,
           onStatus: reportUpdateStatus,
         }),
+        h(SupportEntry, { version: runningVersion }),
       h('span', { className: 'dim-githubAction' },
         h('a', {
           className: 'dim-githubLink',

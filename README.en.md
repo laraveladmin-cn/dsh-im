@@ -165,7 +165,7 @@ Local `dsh web` and DSH Desktop reuse the current Host's internal services by de
 To try the latest code before it is published to npm, use the GitHub-source installer instead:
 
 ```sh
-npx -y github:xmanrui/dsh-im install
+npx -y github:laraveladmin-cn/dsh-im install
 ```
 
 A GitHub-source installation fetches and builds a Git dependency directly. With pnpm 10 or newer, the profile may first need an `allowBuilds` entry in `pnpm-workspace.yaml`. Most users should prefer the stable npm release.
@@ -188,15 +188,15 @@ A GitHub-source installation fetches and builds a Git dependency directly. With 
 >
 >    ```sh
 >    # macOS / Linux
->    PATH="/opt/homebrew/bin:$PATH" dsh plugin --profile web add --save-exact github:xmanrui/dsh-im
+>    PATH="/opt/homebrew/bin:$PATH" dsh plugin --profile web add --save-exact github:laraveladmin-cn/dsh-im
 >    ```
 >
 >    ```powershell
 >    # Windows PowerShell
->    $env:PATH = "<folder containing pnpm 10.x>;$env:PATH"; dsh plugin --profile web add --save-exact github:xmanrui/dsh-im
+>    $env:PATH = "<folder containing pnpm 10.x>;$env:PATH"; dsh plugin --profile web add --save-exact github:laraveladmin-cn/dsh-im
 >    ```
 >
-> `npx -y github:xmanrui/dsh-im install` detects this mismatch before invoking pnpm (including the JSON-format `.modules.yaml` pnpm 12 writes) and prints the same guidance.
+> `npx -y github:laraveladmin-cn/dsh-im install` detects this mismatch before invoking pnpm (including the JSON-format `.modules.yaml` pnpm 12 writes) and prints the same guidance.
 
 After installation, follow the built-in instructions on each channel page to scan a QR code or enter credentials. Secrets and Tokens are sent only to the local Harness Host and stored through its protected credential provider; status responses and bot lists never return them.
 

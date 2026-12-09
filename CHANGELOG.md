@@ -6,6 +6,18 @@ This file records the notable changes in each dsh-im release. Its format follows
 
 ## [Unreleased]
 
+## [5.14.0] - 2026-12-09
+
+### Added / 新增
+
+- 设置面板标题栏新增「支持」按钮：打开「支持 DSH-IM」对话框，显示插件版本、GitHub 仓库与 npm 包名，并提供支付宝 / 微信支付两个捐赠二维码（点击放大，图片加载失败时可回退为原图链接）。捐赠完全自愿，不影响功能、许可与更新。
+  The settings header now carries a Support button that opens a "Support DSH-IM" dialog: plugin version, GitHub repository and npm package name, plus Alipay and WeChat Pay donation QR codes that enlarge in place and fall back to the original image link when they fail to load. Donations are voluntary and change nothing about features, licensing or updates.
+
+### Changed / 变更
+
+- 安装与更新说明里的 GitHub 源码地址改为本仓库；LICENSE 补充本分支的修改版权声明。
+  Git-source install instructions now point at this repository, and the LICENSE records the fork's modification copyright.
+
 ## [5.13.1] - 2026-12-09
 
 重新发布以带上清理后的 README（5.13.0 的包内 README 仍含上游赞助内容）。功能无变化。
@@ -2328,7 +2340,8 @@ Thanks to [@Dong09](https://github.com/Dong09) for the Matrix conversation-conte
 - 改进 npm 发布包结构，保留 CLI 入口并避免安装脚本拦截。
   Improved npm package contents to preserve the CLI entry point and avoid install-script blocking.
 
-[Unreleased]: https://github.com/laraveladmin-cn/dsh-im/compare/v5.13.1...HEAD
+[Unreleased]: https://github.com/laraveladmin-cn/dsh-im/compare/v5.14.0...HEAD
+[5.14.0]: https://github.com/laraveladmin-cn/dsh-im/releases/tag/v5.14.0
 [5.13.1]: https://github.com/laraveladmin-cn/dsh-im/releases/tag/v5.13.1
 [5.13.0]: https://github.com/laraveladmin-cn/dsh-im/releases/tag/v5.13.0
 [5.10.0]: https://github.com/xmanrui/dsh-im/compare/v5.9.1...v5.10.0
