@@ -187,7 +187,7 @@ test('profile detection follows only launcher arguments and never guesses from c
 
 test('local, Git, alias and external-directory installations cannot be replaced', async (t) => {
   const f = await fixture(t);
-  for (const spec of ['link:/work/dsh-im', 'file:../dsh-im', 'github:xmanrui/dsh-im', 'git+ssh://git@example.com/repo.git', 'npm:another-plugin@1.0.0']) {
+  for (const spec of ['link:/work/dsh-im', 'file:../dsh-im', 'github:laraveladmin-cn/dsh-im', 'git+ssh://git@example.com/repo.git', 'npm:another-plugin@1.0.0']) {
     await json(join(f.profileDir, 'package.json'), { ...f.manifest, dependencies: { [PACKAGE_NAME]: spec } });
     const inspected = await f.runtime().inspect();
     assert.equal(inspected.blockedReason, 'source-install', spec);
@@ -309,7 +309,7 @@ test('Desktop installation reuses runPlugin with one pinned npm target and no re
   const confirmed = await runtime.inspect();
   assert.deepEqual(await runtime.install('3.0.9', { expectedInstallationKey: confirmed.installationKey }), { exitCode: 0, signal: null });
   assert.equal(f.calls.length, 2);
-  assert.deepEqual(f.calls[0].args, ['config', 'get', '@xmanrui:registry', '--json']);
+  assert.deepEqual(f.calls[0].args, ['config', 'get', '@laraveladmin:registry', '--json']);
   assert.deepEqual(f.calls[1].args, ['add', '-w', '--save-exact', `${PACKAGE_NAME}@3.0.9`, `--registry=${NPM_REGISTRY}`]);
   assert.equal(f.calls[1].cwd, f.profileDir);
   assert.equal(restartCalls, 0);
@@ -320,7 +320,7 @@ test('CLI installation uses the running Node and verified dsh entry, without she
   f.options.execArgv = ['--expose-internals'];
   await f.runtime().install('3.0.9');
   const [preflight, install] = f.calls;
-  assert.deepEqual(preflight.argv, ['pnpm', 'config', 'get', '@xmanrui:registry', '--json']);
+  assert.deepEqual(preflight.argv, ['pnpm', 'config', 'get', '@laraveladmin:registry', '--json']);
   assert.equal(preflight.cwd, f.profileDir);
   assert.deepEqual(install.argv, [process.execPath, '--expose-internals', f.cliEntry, 'plugin', '--profile', 'update-test',
     'add', '-w', '--save-exact', `${PACKAGE_NAME}@3.0.9`, `--registry=${NPM_REGISTRY}`]);

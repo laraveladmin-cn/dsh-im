@@ -71,22 +71,22 @@
 ---
 
 > [!IMPORTANT]
-> **安装请认准完整包名：`@xmanrui/dsh-im`**
+> **安装请认准完整包名：`@laraveladmin/dsh-im`**
 >
 > 为避免名称混淆，在插件市场搜索、插件安装框中填写或使用命令安装时，请复制下方完整包名。
 >
 > ```text
-> @xmanrui/dsh-im
+> @laraveladmin/dsh-im
 > ```
 >
 > 选择对应的一条命令：**Desktop** 在内置终端执行，**Web** 在启动当前 Harness 的终端执行。
 >
 > ```sh
-> dsh plugin --profile desktop add -w @xmanrui/dsh-im
+> dsh plugin --profile desktop add -w @laraveladmin/dsh-im
 > ```
 >
 > ```sh
-> dsh plugin --profile web add -w @xmanrui/dsh-im
+> dsh plugin --profile web add -w @laraveladmin/dsh-im
 > ```
 >
 > 安装后重启 Desktop 或 `dsh web`，Web 刷新浏览器，再打开「设置 → IM机器人」。
@@ -177,12 +177,12 @@ WhatsApp、飞书、Telegram、Discord、Slack、QQ 支持自动保存实际收�
 
 ## 安装
 
-推荐从 npm 安装已发布的稳定版本 **`@xmanrui/dsh-im`**。请按实际使用的运行方式选择对应命令：
+推荐从 npm 安装已发布的稳定版本 **`@laraveladmin/dsh-im`**。请按实际使用的运行方式选择对应命令：
 
 **DSH Desktop**：在当前 Desktop 的内置终端中执行：
 
 ```sh
-dsh plugin --profile desktop add -w @xmanrui/dsh-im
+dsh plugin --profile desktop add -w @laraveladmin/dsh-im
 ```
 
 安装完成后重启 DSH Desktop。
@@ -190,7 +190,7 @@ dsh plugin --profile desktop add -w @xmanrui/dsh-im
 **DSH Web**：在启动当前 Harness 的终端环境中执行：
 
 ```sh
-dsh plugin --profile web add -w @xmanrui/dsh-im
+dsh plugin --profile web add -w @laraveladmin/dsh-im
 ```
 
 安装完成后重启 `dsh web`，并刷新浏览器。
@@ -489,7 +489,7 @@ dsh web --trusted-host dsh.example.com
 如需将 IM 管理额外限制为仅本机访问，可在当前 Web profile 的 `cordis.patch.yml` 中设置：
 
 ```yaml
-- id: xmanrui-dsh-im
+- id: laraveladmin-dsh-im
   config:
     rpcAuthority: loopback
 ```
@@ -521,7 +521,7 @@ dsh web --trusted-host dsh.example.com
 如需固定一种语言、不随阅读者的界面语言变化，可在插件配置中设置 `language`（也接受 `en-US`、`english`），或设置环境变量 `DSH_IM_LANGUAGE=en`：
 
 ```yaml
-- id: xmanrui-dsh-im
+- id: laraveladmin-dsh-im
   config:
     language: en
 ```

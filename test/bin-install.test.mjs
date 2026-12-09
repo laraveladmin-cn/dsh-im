@@ -95,6 +95,6 @@ test('uninstall refusal speaks of 卸载, never of 安装', async () => {
     assert.equal(result.status, 1);
     assert.match(result.stderr ?? '', /本次卸载/);
     assert.doesNotMatch(result.stderr ?? '', /本次安装/);
-    assert.match(result.stderr ?? '', /remove @xmanrui\/dsh-im/);
+    assert.match(result.stderr ?? '', /remove @laraveladmin\/dsh-im/);
   });
 });

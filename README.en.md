@@ -70,22 +70,22 @@
 ---
 
 > [!IMPORTANT]
-> **Install using the full package name: `@xmanrui/dsh-im`**
+> **Install using the full package name: `@laraveladmin/dsh-im`**
 >
 > To avoid name confusion, copy the full package name below when searching the plugin marketplace, entering it in the plugin installer, or installing from the command line.
 >
 > ```text
-> @xmanrui/dsh-im
+> @laraveladmin/dsh-im
 > ```
 >
 > Choose one command: use **Desktop**'s built-in terminal or the terminal used to start the current Harness for **Web**.
 >
 > ```sh
-> dsh plugin --profile desktop add -w @xmanrui/dsh-im
+> dsh plugin --profile desktop add -w @laraveladmin/dsh-im
 > ```
 >
 > ```sh
-> dsh plugin --profile web add -w @xmanrui/dsh-im
+> dsh plugin --profile web add -w @laraveladmin/dsh-im
 > ```
 >
 > Restart Desktop or `dsh web`, refresh the browser for Web, then open **Settings → IM Bot**.
@@ -172,12 +172,12 @@ After the model calls the file-return tool, the plugin hands the specified file 
 
 ## Installation
 
-Install the published stable release of **`@xmanrui/dsh-im`** from npm (recommended). Choose the command for the application you use:
+Install the published stable release of **`@laraveladmin/dsh-im`** from npm (recommended). Choose the command for the application you use:
 
 **DSH Desktop**: run in the current Desktop application's built-in terminal:
 
 ```sh
-dsh plugin --profile desktop add -w @xmanrui/dsh-im
+dsh plugin --profile desktop add -w @laraveladmin/dsh-im
 ```
 
 Restart DSH Desktop after installation.
@@ -185,7 +185,7 @@ Restart DSH Desktop after installation.
 **DSH Web**: run in the terminal environment used to start the current Harness:
 
 ```sh
-dsh plugin --profile web add -w @xmanrui/dsh-im
+dsh plugin --profile web add -w @laraveladmin/dsh-im
 ```
 
 Restart `dsh web` and refresh the browser after installation.
@@ -472,7 +472,7 @@ With a reverse proxy, preserve the browser-facing domain and port in the `Host` 
 To additionally restrict IM management to local access, set the following in the active Web profile's `cordis.patch.yml`:
 
 ```yaml
-- id: xmanrui-dsh-im
+- id: laraveladmin-dsh-im
   config:
     rpcAuthority: loopback
 ```
@@ -504,7 +504,7 @@ Run `node scripts/verify-interface-language.mjs /path/to/deepseek-harness` to ve
 To pin one language regardless of who is reading the interface, set `language` in the plugin config (also accepts `en-US` or `english`), or set the `DSH_IM_LANGUAGE=en` environment variable:
 
 ```yaml
-- id: xmanrui-dsh-im
+- id: laraveladmin-dsh-im
   config:
     language: en
 ```
