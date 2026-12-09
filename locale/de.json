@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "IM-Bots (dsh-im)",
+    "description": "Verbindet IM-Bots per QR-Code oder Bot-Zugangsdaten mit DeepSeek Harness (Feishu, WeChat, DingTalk, WeCom, QQ, Slack, Telegram, Discord, WhatsApp, iMessage, Matrix sowie der AI Office Connector). Jeder Kanal kann mehrere Bots aufnehmen; Arbeitsbereich, Modell, Agent-Preset, Zugriffsrichtlinie und Sitzungsbindung gelten je Bot.",
+    "detail": "docs/DETAIL.de.md"
+  }
+}

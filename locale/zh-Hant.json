@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "IM 機器人 (dsh-im)",
+    "description": "透過掃碼或機器人憑證把 IM 機器人接入 DeepSeek Harness（飛書、微信、釘釘、企業微信、QQ、Slack、Telegram、Discord、WhatsApp、iMessage、Matrix 以及 AI Office Connector）。每個渠道可接多個機器人，工作區、模型、Agent Preset、存取策略與會話綁定按機器人各自保存。",
+    "detail": "docs/DETAIL.zh-Hant.md"
+  }
+}

@@ -6,6 +6,20 @@ This file records the notable changes in each dsh-im release. Its format follows
 
 ## [Unreleased]
 
+## [5.15.0] - 2026-12-09
+
+### Added / 新增
+
+- 多语言文档：README 增加语言索引，各语言说明放到 `docs/readme/<lang>.md`；插件详情页支持 19 种语言（`locale/<lang>.json` 声明 `meta.detail` → `docs/DETAIL.<lang>.md`），详情页与各 README 均带语言切换链接。
+  Multilingual documentation: the README now carries a language index with one document per language under `docs/readme/<lang>.md`, and the plugin details page supports 19 languages (`locale/<lang>.json` declares `meta.detail` → `docs/DETAIL.<lang>.md`); every README and detail page carries the generated language switcher.
+- `scripts/build-lang-switch.mjs`（`npm run docs` / `npm run check:docs`）统一生成语言切换行，新增语言只需补文件与一行配置。
+  `scripts/build-lang-switch.mjs` (`npm run docs` / `npm run check:docs`) generates the switcher, so a new language is one file plus one config row.
+
+### Changed / 变更
+
+- 英文 README 移到 `docs/readme/en.md`（相对链接已改为从该目录解析）；打包清单加入 `docs/readme`、`docs/DETAIL.*.md` 与 `docs/images`。
+  The English README moved to `docs/readme/en.md` (relative links rewritten for that location); the package manifest now ships `docs/readme`, `docs/DETAIL.*.md` and `docs/images`.
+
 ## [5.14.0] - 2026-12-09
 
 ### Added / 新增
@@ -2340,7 +2354,8 @@ Thanks to [@Dong09](https://github.com/Dong09) for the Matrix conversation-conte
 - 改进 npm 发布包结构，保留 CLI 入口并避免安装脚本拦截。
   Improved npm package contents to preserve the CLI entry point and avoid install-script blocking.
 
-[Unreleased]: https://github.com/laraveladmin-cn/dsh-im/compare/v5.14.0...HEAD
+[Unreleased]: https://github.com/laraveladmin-cn/dsh-im/compare/v5.15.0...HEAD
+[5.15.0]: https://github.com/laraveladmin-cn/dsh-im/releases/tag/v5.15.0
 [5.14.0]: https://github.com/laraveladmin-cn/dsh-im/releases/tag/v5.14.0
 [5.13.1]: https://github.com/laraveladmin-cn/dsh-im/releases/tag/v5.13.1
 [5.13.0]: https://github.com/laraveladmin-cn/dsh-im/releases/tag/v5.13.0

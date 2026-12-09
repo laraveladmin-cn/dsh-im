@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "IM-bots (dsh-im)",
+    "description": "Verbindt IM-bots via QR-code of botgegevens met DeepSeek Harness (Feishu, WeChat, DingTalk, WeCom, QQ, Slack, Telegram, Discord, WhatsApp, iMessage, Matrix en de AI Office Connector). Elk kanaal kan meerdere bots bevatten; elke bot houdt zijn eigen werkruimte, model, Agent Preset, toegangsbeleid en sessiekoppeling.",
+    "detail": "docs/DETAIL.nl.md"
+  }
+}

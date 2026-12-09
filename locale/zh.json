@@ -1,6 +1,7 @@
 {
   "meta": {
     "title": "IM 机器人 (dsh-im)",
-    "description": "把微信、飞书、企微、钉钉、QQ、Telegram、WhatsApp、Slack、Discord、Matrix接入DSH。"
+    "description": "通过扫码或机器人凭据把 IM 机器人接入 DeepSeek Harness（飞书、微信、钉钉、企业微信、QQ、Slack、Telegram、Discord、WhatsApp、iMessage、Matrix 以及 AI Office Connector）。每个渠道可接多个机器人，工作区、模型、Agent Preset、访问策略与会话绑定按机器人独立保存。",
+    "detail": "docs/DETAIL.zh.md"
   }
 }

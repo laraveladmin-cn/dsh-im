@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Boty IM (dsh-im)",
+    "description": "Łączy boty komunikatorów z DeepSeek Harness przez kod QR lub dane logowania bota (Feishu, WeChat, DingTalk, WeCom, QQ, Slack, Telegram, Discord, WhatsApp, iMessage, Matrix oraz AI Office Connector). Każdy kanał obsługuje wiele botów, a każdy bot ma własny obszar roboczy, model, Agent Preset, zasady dostępu i powiązanie sesji.",
+    "detail": "docs/DETAIL.pl.md"
+  }
+}

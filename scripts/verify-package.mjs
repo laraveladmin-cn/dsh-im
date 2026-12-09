@@ -25,7 +25,7 @@ const required = [
   'cordis.patch.yml',
   'scripts/verify-injected-context.mjs',
   'README.md',
-  'README.en.md',
+  'docs/readme/en.md',
   'PROACTIVE_DELIVERY.md',
   'PROACTIVE_DELIVERY.en.md',
   'THIRD_PARTY_NOTICES.md',
@@ -86,6 +86,28 @@ const [
   readSourceTree(resolve(root, 'plugin-src/client')),
   stat(resolve(root, 'bin/dsh-im.mjs')),
 ]);
+// Localized manifest metadata: every language ships its own meta and a detail
+// document inside docs/. A declared document must exist — a missing file is an
+// error in the plugin manager, not a README fallback.
+const localeDirectory = resolve(root, 'locale');
+const localeFiles = (await readdir(localeDirectory)).filter((name) => name.endsWith('.json')).sort();
+if (localeFiles.length !== 19) {
+  throw new Error(`locale/ must ship 19 language files, found ${localeFiles.length}`);
+}
+for (const fileName of localeFiles) {
+  const locale = fileName.replace(/\.json$/u, '');
+  const data = JSON.parse(await readFile(resolve(localeDirectory, fileName), 'utf8'));
+  const meta = data.meta ?? {};
+  if (typeof meta.title !== 'string' || meta.title.trim() === ''
+    || typeof meta.description !== 'string' || meta.description.trim() === '') {
+    throw new Error(`locale/${fileName} must carry meta.title and meta.description`);
+  }
+  if (meta.detail !== `docs/DETAIL.${locale}.md`) {
+    throw new Error(`locale/${fileName} must declare docs/DETAIL.${locale}.md as meta.detail`);
+  }
+  await access(resolve(root, meta.detail));
+}
+
 const manifest = JSON.parse(manifestText);
 const lock = JSON.parse(lockText);
 

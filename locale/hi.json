@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "IM बॉट (dsh-im)",
+    "description": "QR कोड या बॉट क्रेडेंशियल से IM बॉट को DeepSeek Harness से जोड़ता है (Feishu, WeChat, DingTalk, WeCom, QQ, Slack, Telegram, Discord, WhatsApp, iMessage, Matrix और AI Office Connector)। हर चैनल में कई बॉट जुड़ सकते हैं, और हर बॉट अपना वर्कस्पेस, मॉडल, Agent Preset, एक्सेस नीति और सत्र बाइंडिंग रखता है।",
+    "detail": "docs/DETAIL.hi.md"
+  }
+}

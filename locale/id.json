@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Bot IM (dsh-im)",
+    "description": "Menghubungkan bot IM ke DeepSeek Harness lewat kode QR atau kredensial bot (Feishu, WeChat, DingTalk, WeCom, QQ, Slack, Telegram, Discord, WhatsApp, iMessage, Matrix, serta AI Office Connector). Setiap kanal mendukung beberapa bot, dan setiap bot menyimpan workspace, model, Agent Preset, kebijakan akses, dan pengikatan sesi sendiri.",
+    "detail": "docs/DETAIL.id.md"
+  }
+}

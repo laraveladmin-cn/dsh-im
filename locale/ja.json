@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "IM ボット (dsh-im)",
+    "description": "QR コードやボット認証情報で IM ボットを DeepSeek Harness に接続します（Feishu、WeChat、DingTalk、WeCom、QQ、Slack、Telegram、Discord、WhatsApp、iMessage、Matrix、AI Office Connector）。チャネルごとに複数のボットを接続でき、ワークスペース・モデル・Agent Preset・アクセス ポリシー・セッション バインディングはボットごとに保存されます。",
+    "detail": "docs/DETAIL.ja.md"
+  }
+}

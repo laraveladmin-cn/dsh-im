@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "بوتات IM (dsh-im)",
+    "description": "يربط بوتات المراسلة بـ DeepSeek Harness عبر رمز QR أو بيانات اعتماد البوت (Feishu وWeChat وDingTalk وWeCom وQQ وSlack وTelegram وDiscord وWhatsApp وiMessage وMatrix إضافة إلى AI Office Connector). تدعم كل قناة عدة بوتات، ويحفظ كل بوت مساحة عمله ونموذجه وAgent Preset وسياسة الوصول وربط الجلسة على حدة.",
+    "detail": "docs/DETAIL.ar.md"
+  }
+}

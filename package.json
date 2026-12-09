@@ -1,6 +1,6 @@
 {
   "name": "@laraveladmin/dsh-im",
-  "version": "5.14.0",
+  "version": "5.15.0",
   "icon": "./assets/logo-plugin-message-link-gradient.webp",
   "description": "把微信、飞书、企微、钉钉、QQ、Telegram、WhatsApp、Slack、Discord、Matrix接入DSH。 Connect Telegram, WhatsApp, Slack, Discord, Matrix, WeChat, Feishu, WeCom, DingTalk, and QQ to DSH.",
   "keywords": [
@@ -71,8 +71,10 @@
     "docs/preset-workspaces.md",
     "LICENSE",
     "README.md",
-    "README.en.md",
-    "THIRD_PARTY_NOTICES.md"
+    "THIRD_PARTY_NOTICES.md",
+    "docs/readme",
+    "docs/DETAIL.*.md",
+    "docs/images"
   ],
   "dsh": {
     "bundle": {
@@ -107,7 +109,9 @@
     "test": "node --test test/*.test.mjs test/channels/*/*.test.mjs",
     "check": "npm run build && npm test && node scripts/verify-package.mjs",
     "build:full": "node plugin-src/client/build.mjs --channels=all && node plugin-src/host/build.mjs --channels=all",
-    "prepublishOnly": "npm run build:full && node scripts/verify-package.mjs"
+    "prepublishOnly": "npm run build:full && node scripts/verify-package.mjs",
+    "docs": "node scripts/build-lang-switch.mjs",
+    "check:docs": "node scripts/build-lang-switch.mjs --check"
   },
   "engines": {
     "node": ">=22.19"

@@ -1,6 +1,7 @@
 {
   "meta": {
     "title": "IM bots (dsh-im)",
-    "description": "Connect Telegram, WhatsApp, Slack, Discord, Matrix, WeChat, Feishu, WeCom, DingTalk, and QQ to DSH."
+    "description": "Connects IM bots to DeepSeek Harness by QR code or bot credentials (Feishu, WeChat, DingTalk, WeCom, QQ, Slack, Telegram, Discord, WhatsApp, iMessage, Matrix, plus the AI Office Connector). Every channel supports multiple bots, and each bot keeps its own workspace, model, agent preset, access policy and session binding.",
+    "detail": "docs/DETAIL.en.md"
   }
 }

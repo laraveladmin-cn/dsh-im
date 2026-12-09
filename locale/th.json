@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "บอต IM (dsh-im)",
+    "description": "เชื่อมบอต IM เข้ากับ DeepSeek Harness ด้วยคิวอาร์โค้ดหรือข้อมูลรับรองของบอต (Feishu, WeChat, DingTalk, WeCom, QQ, Slack, Telegram, Discord, WhatsApp, iMessage, Matrix และ AI Office Connector) แต่ละช่องทางรองรับหลายบอต และแต่ละบอตเก็บเวิร์กสเปซ โมเดล Agent Preset นโยบายการเข้าถึง และการผูกเซสชันแยกกัน",
+    "detail": "docs/DETAIL.th.md"
+  }
+}

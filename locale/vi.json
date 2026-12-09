@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Bot IM (dsh-im)",
+    "description": "Kết nối bot IM với DeepSeek Harness bằng mã QR hoặc thông tin xác thực của bot (Feishu, WeChat, DingTalk, WeCom, QQ, Slack, Telegram, Discord, WhatsApp, iMessage, Matrix và AI Office Connector). Mỗi kênh nhận nhiều bot và mỗi bot lưu riêng không gian làm việc, mô hình, Agent Preset, chính sách truy cập và liên kết phiên.",
+    "detail": "docs/DETAIL.vi.md"
+  }
+}

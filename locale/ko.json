@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "IM 봇 (dsh-im)",
+    "description": "QR 코드나 봇 자격 증명으로 IM 봇을 DeepSeek Harness에 연결합니다(Feishu, WeChat, DingTalk, WeCom, QQ, Slack, Telegram, Discord, WhatsApp, iMessage, Matrix, AI Office Connector). 채널마다 여러 봇을 연결할 수 있고, 워크스페이스·모델·Agent Preset·접근 정책·세션 바인딩은 봇마다 저장됩니다.",
+    "detail": "docs/DETAIL.ko.md"
+  }
+}
