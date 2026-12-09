@@ -1,0 +1,7 @@
+url: https://github.com/laraveladmin-cn/dsh-im
+name: laraveladmin-cn/dsh-im
+category: remote
+icon: https://raw.githubusercontent.com/laraveladmin-cn/dsh-im/main/assets/logo-icon.png
+description:
+  en: 'Connects DeepSeek Harness to your own IM accounts across eleven channels — WeChat, Feishu, WeCom (robot and self-built app), DingTalk, QQ, Telegram, WhatsApp, Slack, Discord, iMessage and Matrix — with one settings page, per-bot workspaces, models and sessions, and two-way files and images.'
+  zh: '把微信、飞书、企微（智能机器人与自建应用）、钉钉、QQ、Telegram、WhatsApp、Slack、Discord、iMessage、Matrix 十一个渠道接入 DeepSeek Harness：统一设置页，每个机器人独立工作区、模型与会话，支持文件和图片双向收发。'
