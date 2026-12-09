@@ -6,6 +6,12 @@ This file records the notable changes in each dsh-im release. Its format follows
 
 ## [Unreleased]
 
+## [5.13.1] - 2026-12-09
+
+重新发布以带上清理后的 README（5.13.0 的包内 README 仍含上游赞助内容）。功能无变化。
+
+Republished to ship the cleaned README (the 5.13.0 tarball still carried upstream sponsorship content). No functional changes.
+
 ## [5.13.0] - 2026-12-09
 
 本仓库作为定制分支的首个发布：包名改为 `@laraveladmin/dsh-im`，渠道能力与上游 5.12.0 一致。
@@ -2322,7 +2328,8 @@ Thanks to [@Dong09](https://github.com/Dong09) for the Matrix conversation-conte
 - 改进 npm 发布包结构，保留 CLI 入口并避免安装脚本拦截。
   Improved npm package contents to preserve the CLI entry point and avoid install-script blocking.
 
-[Unreleased]: https://github.com/laraveladmin-cn/dsh-im/compare/v5.13.0...HEAD
+[Unreleased]: https://github.com/laraveladmin-cn/dsh-im/compare/v5.13.1...HEAD
+[5.13.1]: https://github.com/laraveladmin-cn/dsh-im/releases/tag/v5.13.1
 [5.13.0]: https://github.com/laraveladmin-cn/dsh-im/releases/tag/v5.13.0
 [5.10.0]: https://github.com/xmanrui/dsh-im/compare/v5.9.1...v5.10.0
 [5.9.1]: https://github.com/xmanrui/dsh-im/compare/v5.9.0...v5.9.1
