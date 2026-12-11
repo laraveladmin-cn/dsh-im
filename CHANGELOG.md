@@ -6,6 +6,14 @@ This file records the notable changes in each dsh-im release. Its format follows
 
 ## [Unreleased]
 
+## [5.15.1] - 2026-12-11
+
+### Changed / 变更
+
+- 新增 `.github/workflows/release.yml`：推 `v*` tag 时自动创建 GitHub Release，并用 **npm Trusted Publishing（OIDC）** 自动 `npm publish --access public`（无需 token、网页授权或 OTP）；仓库 secret `NPM_TOKEN` 存在时改用 token 兜底。
+- `docs/RELEASING.md` 补充「全自动发布」配置步骤（npm 包 Settings → Trusted Publisher → GitHub Actions：`laraveladmin-cn` / `dsh-im` / `release.yml`）。
+- 无运行时改动：宿主端与客户端代码未变，升级后无需重启。
+
 ## [5.15.0] - 2026-12-09
 
 ### Added / 新增

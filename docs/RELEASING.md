@@ -24,6 +24,23 @@ git push origin custom:main   # fork 的默认分支与发布一致
 
 ## 2. 发布到 npm
 
+### 2.1 全自动（推荐，一次性配置）
+
+推 `v*` tag 会触发 [`.github/workflows/release.yml`](../.github/workflows/release.yml)：创建/刷新 GitHub Release，并用 **npm Trusted Publishing（OIDC）** 自动 `npm publish`，无需 token、网页授权或 OTP。
+
+一次性配置：npmjs.com → 包 `@laraveladmin/dsh-im` → **Settings → Trusted Publisher → GitHub Actions**：
+
+| 字段 | 值 |
+| --- | --- |
+| Organization or user | `laraveladmin-cn` |
+| Repository | `dsh-im` |
+| Workflow filename | `release.yml` |
+| Environment name | 留空 |
+
+Allowed actions 勾选 `Allow npm publish`，`Set up connection` 并完成 2FA 确认。仓库 secret `NPM_TOKEN`（Automation / bypass 2FA granular token）存在时改用 token 发布作为兜底。
+
+### 2.2 手动（兜底）
+
 npm 账号开启了两步验证，**不要直接 `npm publish`**（需要 TTY）：
 
 ```sh
