@@ -56,6 +56,9 @@ jobs:
       - name: Verify package version matches the tag
         run: |
           node -e "const v=require('./package.json').version, t=process.env.GITHUB_REF_NAME.replace(/^v/,''); if(v!==t){console.error('package.json',v,'!= tag',t);process.exit(1)}"
+      # The committed lib/ bundles are verified by the repository CI
+      # (`Committed bundles must match their source`); --ignore-scripts skips
+      # prepublishOnly (build:full) because CI does not install the dev deps.
       - name: Publish to npm (Trusted Publishing or NPM_TOKEN)
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
@@ -70,8 +73,8 @@ jobs:
           if [ -n "${NODE_AUTH_TOKEN:-}" ]; then
             echo "Publishing with NPM_TOKEN"
             printf '//registry.npmjs.org/:_authToken=%s\n' "$NODE_AUTH_TOKEN" > "$RUNNER_TEMP/npmrc"
-            npm publish --userconfig "$RUNNER_TEMP/npmrc" --registry https://registry.npmjs.org --access public
+            npm publish --ignore-scripts --userconfig "$RUNNER_TEMP/npmrc" --registry https://registry.npmjs.org --access public
           else
             echo "Publishing with Trusted Publishing (OIDC)"
-            npm publish --registry https://registry.npmjs.org --access public
+            npm publish --ignore-scripts --registry https://registry.npmjs.org --access public
           fi
